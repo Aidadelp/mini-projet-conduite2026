@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expérience de conduite accompagnée</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff0f5;
+      color: #222;
+    }
+
+    header {
+      background-color: #d96c9f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      padding: 15px;
+    }
+
+    section {
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+      border: 1px solid #999;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #d96c9f;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Expérience de conduite accompagnée</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Nouvelle expérience</h2>
+
+      <form>
+        <label for="dateConduite">Date</label>
+        <input type="date" id="dateConduite" name="dateConduite" required>
+
+        <label for="heureDepart">Heure de départ</label>
+        <input type="time" id="heureDepart" name="heureDepart" required>
+
+        <label for="heureArrivee">Heure d'arrivée</label>
+        <input type="time" id="heureArrivee" name="heureArrivee" required>
+
+        <label for="kilometrage">Kilométrage parcouru</label>
+        <input type="number" id="kilometrage" name="kilometrage" min="0" step="1" required>
+
+        <label for="meteo">Météo</label>
+        <select id="meteo" name="meteo" required>
+          <option value="">Choisir</option>
+          <option value="1">Soleil</option>
+          <option value="2">Nuageux</option>
+          <option value="3">Pluie</option>
+          <option value="4">Neige</option>
+          <option value="5">Brouillard</option>
+        </select>
+
+        <label for="typeTrajet">Type de trajet</label>
+        <select id="typeTrajet" name="typeTrajet" required>
+          <option value="">Choisir</option>
+          <option value="1">Ville</option>
+          <option value="2">Route</option>
+          <option value="3">Autoroute</option>
+          <option value="4">Campagne</option>
+        </select>
+
+        <label for="manoeuvre">Manœuvre particulière</label>
+        <select id="manoeuvre" name="manoeuvre" required>
+          <option value="">Choisir</option>
+          <option value="1">Créneau</option>
+          <option value="2">Demi-tour</option>
+          <option value="3">Stationnement</option>
+          <option value="4">Insertion sur autoroute</option>
+          <option value="5">Aucune</option>
+        </select>
+
+        <label for="commentaire">Commentaire</label>
+        <textarea id="commentaire" name="commentaire" rows="4"></textarea>
+
+        <button type="submit">Enregistrer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Aida Delpasand - Projet Web Front-End 2026</p>
+  </footer>
+</body>
+</html>
